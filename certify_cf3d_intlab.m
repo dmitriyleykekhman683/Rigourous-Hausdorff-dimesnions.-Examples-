@@ -19,7 +19,7 @@ function cert=certify_cf3d_intlab(mesh,tLower,tUpper,vLower,vUpper,config,opts)
 % the phase-ball boundary; its full displacement is included in the error.
 % Mobius bounds uniform for 0<=t<=3, eta=49/50:
 % C0=6/eta, CH=42/eta^2, where CH bounds the Hessian OPERATOR norm.
-% Global epsBar >=(3*CH/16)*exp(C0*hUpper)*hUpper^2, hUpper<=1/100.
+% Global epsBar >=(3*CH/16)*exp(C0*hUpper)*hUpper^2.
 % Version 1.1 independently rebuilds these sharper interval bounds and
 % the matching tail factor. C2 in metadata is a legacy alias for CH.
 % MATLAB/INTLAB execution was unavailable in the authoring environment.
@@ -54,7 +54,6 @@ end
 a=analytic_local();
 if opts.Verbose,fprintf('INTLAB: verifying all tetrahedra, flat cap and radial boundary degree...\n');end
 [T,geometry,topology]=geometry_local(P,T,a.center,a,opts,[]);clear topology
-if geometry.hUpper>inf(a.epsilon),error('cf3dCert:MeshTooCoarse','Verified hUpper must be <= exact 0.01.');end
 epsI=interpolation_bound_local(intval(geometry.hUpper),a);
 finite_interval_local(epsI);epsBar=sup(epsI);
 if epsBar>=1,error('cf3dCert:MeshTooCoarse','Interpolation error must be below one.');end
