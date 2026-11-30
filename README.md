@@ -188,7 +188,11 @@ Certification additionally requires `certify_cf3d_intlab.m`. The mesh wrapper us
 
 Main options are `SystemMode`, `Hcap`, `R`, `TailStrategy`, `UseParallel`, `MaxWorkers`, `GeometryCacheMB`, `BranchBatchSize`, `EndpointPadding`, and `MeshOptions`. The wrappers set only a subset; other defaults are defined in `cf3d_dimension.m`.
 
-**Current checker restriction:** `certify_cf3d_intlab.m` explicitly requires the verified maximum tetrahedron diameter to be at most `0.01`, in addition to an interpolation error below one and verified geometry. Larger meshes accepted by the uncertified workflow may therefore be rejected by the current checker.
+The INTLAB checker independently verifies mesh admissibility,
+computes a verified upper bound on the actual maximum tetrahedron
+diameter, and requires the resulting interpolation error to be
+below one. Mesh diameter is not constrained by the geometric
+padding parameter.
 
 The 3D lattice tail requires `t > 3/2`; the 2D infinite continued-fraction tails require `t > 1`. The supplied root searches enforce their supported parameter ranges. Both continued-fraction implementations use the one-step dimension criterion directly; no dimension-halving step is needed.
 
