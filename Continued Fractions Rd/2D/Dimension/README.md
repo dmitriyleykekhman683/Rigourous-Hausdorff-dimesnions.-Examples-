@@ -1,122 +1,130 @@
-# Verified full-lattice 2D continued-fraction dimension
+# Verified Hausdorff dimension of complex continued fractions
 
-The system is theta_e(z)=1/(z+e), E=N x Z, on the disk centered at 1/2
-with radius 1/2. All signed retained digits satisfy |e|<R. Tail estimates
-apply to the complementary alphabet |e|>=R. The analytic hypotheses are
-the eigenfunction, interpolation and lattice estimates of Sections 5/7.
+This folder certifies the Hausdorff dimension of the full complex
+continued-fraction system
 
-The certificate uses N=600, R=400 and the exact decimal endpoints
-1.855800 and 1.855848. N=400 attempts did not establish both endpoint signs.
+```text
+theta_e(z) = 1/(z+e),
+E = {m+ni : m=1,2,3,...; n in Z},
+X = {z in C : |z-1/2| <= 1/2}.
+```
 
-See CERTIFICATE.json and verification_report.md for the actually executed
-endpoint tests and their interpretation. No saved floating eigenvalue is
-used as proof. Positive witnesses are merely candidates, independently
-checked by recomputing the full operator action with certified bounds.
+The certified enclosure is
 
-## Reproduction
+```text
+1.855800 < dim_H J_E < 1.855848.
+```
 
-Install requirements.txt and run:
+The calculation uses bilinear interpolation on a uniform tensor grid of
+side `h=1/600` and radial cutoff `R=400`. Exactly the digits with `|e|<400`
+are retained; the tail `|e|>=400` is bounded analytically. Certification
+uses the eigenfunction, interpolation, and lattice-tail estimates in
+Sections 5 and 7 of the accompanying paper.
 
-    python test_arithmetic.py
-    python replay.py
-    python row_bounds.py
+## Reproduce the verification
 
-The full replay rebuilds every action from frozen witnesses; it does not
-trust reported matrices, eigenvalues, residuals or pass flags. The original
-full endpoint actions were executed once; a second full replay was not run
-in the authoring session. CERTIFICATE.json records their provenance.
+Keep the 11 release files listed below together. The pinned dependencies
+were tested with Python 3.12. From this folder, run the commands in order:
 
-To generate candidates, use verify_dimension.py. Its --coarse option only
-controls the candidate eigenproblem; --N controls the grid actually checked.
-The candidate phase uses sparse matrices and cubic interpolation. It never
-turns an eigs result into a certificate without the full verified action.
+```bash
+python -m pip install -r requirements.txt
+python test_arithmetic.py
+python replay.py
+python row_bounds.py
+```
 
-## Exact geometry and symmetry
+The arithmetic tests compare selected calculations with independent exact
+rational and Arb evaluations. The full replay rebuilds the alphabet, grid,
+weight bounds, constants, and operator actions from the positive witnesses.
+Successful endpoint verification ends with:
 
-The grid is exact rational (ix/N,iy/N), 0<=ix<=N, 0<=iy<=N/2, with iy
-varying fastest. Conjugation symmetry of the full signed alphabet makes
-the positive eigenfunction even in the transverse coordinate. Therefore
-reflection covers the full rectangular grid with half as many rows.
-For the holomorphic map the imaginary coordinate is -(y+n)/|z+e|^2;
-folding replaces this by |y+n|/|z+e|^2. All signed digits are still summed
-individually. No factor-of-two approximation of a half-alphabet is used.
+```text
+CERTIFIED: 1.855800 < dimension < 1.855848.
+```
 
-Branch-image denominators and numerators are computed as int64 integers.
-Rounded reciprocal cell guesses are repaired using exact integer remainders;
-assertions verify membership in a valid closed grid cell. Grid-face
-representations agree exactly as tensor interpolants. Integer-range guards
-exclude overflow and keep all integers used as floats below 2^50.
+The replay writes `REPLAY_CERTIFICATE.json`. The table-coefficient check
+reads this fresh report, checks the witness hashes, and verifies that the
+rounded constants printed in the paper preserve the strict inequalities.
 
-## Certified scalar powers without a dense denominator table
+## Files
 
-A dense table would need tens of billions of entries. Instead, for an
-integer denominator d, its exact binary64 exponent k=floor(log2(d)) and
-q=floor(d/2^(k-7)) identify a dyadic bin. Here 128<=q<=255, with
+| File | Purpose |
+|---|---|
+| `README.md` | Mathematical claim and reproduction instructions. |
+| `requirements.txt` | Pinned Python dependencies. |
+| `verify_dimension.py` | Exact geometry, scalar bounds, and verified operator actions; also includes candidate generation. |
+| `replay.py` | Recomputes both full endpoint checks. |
+| `row_bounds.py` | Checks the printed coefficients using the fresh replay report. |
+| `test_arithmetic.py` | Independent rational/Arb arithmetic checks. |
+| `endpoint_lower_N600_t1855800.npz` | Positive witness at t=1.855800. |
+| `endpoint_upper_N600_t1855848.npz` | Positive witness at t=1.855848. |
+| `ARITHMETIC_TESTS.json` | Recorded arithmetic-test results; regenerated by the tests. |
+| `CERTIFICATE.json` | Recorded final endpoint results, hashes, environment, and assumptions, supplied for reference. |
+| `TABLE_ROW_CERTIFICATE.json` | Recorded rounded-coefficient results; regenerated by the table check. |
 
-    a=q*2^(k-7), b=(q+1)*2^(k-7), a<=d<b,
-    z=(b-d)/b, 0<z<=1/(q+1)<0.008.
+`REPLAY_CERTIFICATE.json` is an additional output generated when the replay
+runs; it is not a required download. Executable verification does not read
+`CERTIFICATE.json` or trust its saved success flags. The two `.npz` files
+are required inputs. Their vectors need not be accurate eigenvectors:
+only the recomputed strict inequalities are used. No eigenvalue search is
+needed to replay the supplied certificate.
 
-Conversion d to binary64 is exact under the range guards. The bucket is
-verified independently against Python's exact integer bit_length.
+## Spectral comparisons and table constants
 
-Use the positive binomial expansion
+For the retained bilinear collocation matrix `M`, the comparison matrices
+are
 
-    (d/N^2)^(-t)=(b/N^2)^(-t)*sum_{j>=0} (t)_j/j! * z^j.
+```text
+A = M/(1+C_h) + C_R_l * 1 * b0^T,
+B = M/(1-C_h) + C_R_u * 1 * b0^T.
+```
 
-The first six terms give the lower polynomial. The remainder is bounded
-by a6*zmax^6/(1-((t+6)/7)*zmax); subsequent term ratios decrease for t>1.
-Arb at 128 bits bounds each scaled coefficient and the upper remainder,
-which is included in the constant coefficient of the upper polynomial.
-The stored binary64 lower/upper coefficients are explicitly outward bounds.
-No floating pow, exp or log evaluation is trusted in the full action.
+Here `1` is the all-ones vector and `b0` selects the origin node. The tail
+is added after the interpolation division. For a positive nodal vector
+`w`, the lower test requires every ratio `(Aw)_i/w_i` to exceed one and
+every residual `(Aw-w)_i` to be positive. The upper test requires every
+ratio `(Bw)_i/w_i` to be below one and every residual `(Bw-w)_i` negative.
 
-A coefficientwise ratio kappa proves P_upper(z)<=kappa*P_lower(z) for z>=0.
-This also lets one sum with either polynomial and enclose both sides of
-the true retained action, allowing either strict pressure sign to be tested
-at each endpoint using the same witness and one full positive sum.
+The table coefficients are
 
-## Floating arithmetic enclosure
+| Constant | Value | Interpretation |
+|---|---:|---|
+| `C_h` | 0.0000076651 | Common upper bound at both endpoints. |
+| `C_R_l` | 0.000062613 | Lower tail coefficient at t=1.855800. |
+| `C_R_u` | 0.000066493 | Upper tail coefficient at t=1.855848. |
 
-The action uses nonnegative nested bilinear interpolation and the positive
-power polynomial. There are fewer than 40 floating operations per branch.
-For m=96*#branches+1024, u=2^-53, gamma=m*u/(1-m*u), the exact polynomial
-sum lies between fl(S)/(1+gamma) and fl(S)/(1-gamma). All further divisions,
-kappa scalings, tail additions, ratios and residuals use outward nextafter.
-Normality/overflow guards use Arb. Numba fastmath is disabled; IEEE-754
-round-to-nearest is explicitly selected and checked.
+For these rounded coefficients, the certified pressure bounds are
 
-The matrices are
+```text
+lower ratio > 1.00005574 > 1,
+upper ratio < 0.99999609 < 1.
+```
 
-    A=M/(1+Ch)+Cl*1*b0', B=M/(1-Ch)+Cu*1*b0',
-    Ch=5*t*(2*t+1)/16*h^2*exp(sqrt(10)*t*h), t>3/2.
+## Geometry and arithmetic
 
-The tail is added AFTER the interpolation division. Cl/Cu include the
-cube-integral L_m/U_m lattice bounds, the hyperplane subtraction, shifted
-radial factors, and the full eigenfunction variation factor.
+All 250,903 signed retained digits are summed individually. Conjugation
+symmetry permits reflection to `[0,1] x [0,1/2]`. Its 180,901 nodes cover
+the full 361,201-node grid by the exact symmetry of the operator and
+positive eigenfunction. The holomorphic imaginary coordinate is
+`-(y+n)/|z+e|^2`; reflection stores its absolute value. Every signed branch
+retains its own weight.
 
-A proof requires all lower ratios >1 and lower residuals >0, or all upper
-ratios <1 and upper residuals <0. A failed test is inconclusive unless the
-opposite strict pressure sign is itself certified. The code reports both.
+Branch-image numerators and denominators use exact int64 arithmetic.
+Integer remainder checks repair rounded cell guesses and establish valid
+closed bilinear cells. Range guards exclude integer overflow and ensure
+exact conversion of the relevant integers to binary64.
 
-Independent tests use Fraction geometry and independent Arb exponentials,
-including production-size denominators and all dyadic bin edges.
-JSON floats are exact binary64 round-trip values. Human-readable inequality
-bounds are rounded outwards. MATLAB/INTLAB was not run.
+Arb at 128-bit precision encloses constants and scalar powers. Powers use
+positive binomial polynomials on dyadic denominator bins with an explicit
+series-remainder bound. A coefficientwise comparison encloses both sides
+of each true power. Positive polynomial and bilinear sums use explicit
+accumulated binary64 rounding-error bounds. Subsequent divisions, tail
+additions, ratios, and residuals are rounded outwards. Numba fastmath is
+disabled. The programs select and check round-to-nearest arithmetic and
+guard against overflow and nonzero underflow.
 
-## Candidate regeneration and report provenance
-
-To regenerate fresh proposals and check them, run:
-
-    python verify_dimension.py lower --N 600 --coarse 100
-    python verify_dimension.py upper --N 600 --coarse 200
-
-The packaged proposals were resampled by prepare_finer.py from the enclosed
-coarse-grid vectors. This resampling is optional for the proof: replay.py
-uses the frozen final positive vectors and checks every node. Coarse-vector
-accuracy, resampling accuracy and sampled diagnostics are never assumed.
-
-assemble_certificate.py collects the saved reports of the actually executed
-full checks, rather than rerunning them. row_bounds.py verifies that the
-rounded table coefficients themselves preserve the strict signs. The table
-uses a common endpoint interpolation bound, the lower-tail coefficient at
-the lower endpoint, and the upper-tail coefficient at the upper endpoint.
+Certification assumes the analytical estimates in the paper and standard
+IEEE-754 binary64 basic arithmetic. Verification was executed in Python
+using Arb through python-flint. JSON floats denote exact binary64 values
+written in round-trip format. The decimal inequality bounds in this README
+are rounded outwards.
