@@ -1,14 +1,22 @@
-"""Verify that conservative printed table coefficients preserve both signs."""
+"""Verify the printed table coefficients using the report from replay.py."""
 from pathlib import Path
-import json
+import json,hashlib
 import numpy as np
 from flint import arb
 from verify_dimension import down,up
 HERE=Path(__file__).resolve().parent
 
 def run():
- report=json.loads((HERE/'CERTIFICATE.json').read_text());assert report['interval_certified']
+ # Run replay.py first to generate this full-action certificate.
+ report=json.loads((HERE/'REPLAY_CERTIFICATE.json').read_text());assert report['interval_certified']
+ assert report['interval']==['1.855800','1.855848'] and report['N']==600 and report['R']==400
  lo=report['certificates']['lower'];hi=report['certificates']['upper']
+ for kind,units,item in [('lower',1855800,lo),('upper',1855848,hi)]:
+  assert item['passed'] and (item['N'],item['R'],item['tUnits'],item['kind'])==(600,400,units,kind)
+  name=item['witness'];assert Path(name).name==name
+  assert hashlib.sha256((HERE/name).read_bytes()).hexdigest()==item['sha256']
+ assert lo['ratio_bound']>1 and lo['residual_bound']>0
+ assert hi['ratio_bound']<1 and hi['residual_bound']<0
  c=arb('0.0000076651');l=arb('0.000062613');u=arb('0.000066493')
  assert c>=arb(lo['C_h_upper']) and c>=arb(hi['C_h_upper'])
  assert l<=arb(lo['C_R_lower']) and u>=arb(hi['C_R_upper'])
