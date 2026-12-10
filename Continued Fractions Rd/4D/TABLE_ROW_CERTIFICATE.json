@@ -1,0 +1,8 @@
+{
+  "C_h": "0.02513894",
+  "C_R_u_at_upper": "0.02212552",
+  "C_R_l_at_lower": "0.00113352",
+  "lower_ratio_bound": 1.0153394049900004,
+  "upper_ratio_bound": 0.984044946728248,
+  "passed": true
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "exact_fraction_geometry_checks": 300,
+  "independent_Arb_raw_action_checks": 10,
+  "reflection_and_permutation_witness_invariance": true,
+  "full_retained_alphabet": 114
+}
