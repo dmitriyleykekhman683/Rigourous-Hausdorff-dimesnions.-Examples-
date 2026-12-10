@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "independent_Arb_fast_action_checks": 60,
+  "independent_Arb_direct_outward_checks": 60,
+  "exact_fraction_geometry_checks": 300,
+  "folded_and_full_grids": true,
+  "upper_and_lower_actions": true
+}

@@ -1,0 +1,2708 @@
+{
+  "certifiedFullSpectrum": true,
+  "terminal": {
+    "passed": true,
+    "upperUnits": 1857000,
+    "k0": 1,
+    "deletedQmax": 45,
+    "deletedCount": 50,
+    "finiteMaps": 1715,
+    "finiteLowerSum": 1.1262441592222896,
+    "tail": {
+      "passed": true,
+      "tUnits": 1857000,
+      "Qcut": 45,
+      "original_prefix_count": 50,
+      "L": 128,
+      "finite_shell_checks": 16372,
+      "minimum_finite_margin_lower": 0.2661509698461087,
+      "global_ratio_lower": 100298.19574919654
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "t1Units": 2573455,
+      "t2Units": 3000000,
+      "Qcut": 677,
+      "k0": 4092,
+      "D": [],
+      "tail": {
+        "passed": true,
+        "tUnits": 3000000,
+        "Qcut": 677,
+        "original_prefix_count": 4092,
+        "L": 128,
+        "finite_shell_checks": 16214,
+        "minimum_finite_margin_lower": 9.254219385893327e-07,
+        "global_ratio_lower": 963.0064489260793
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2573455,
+        "N": 32,
+        "fold": true,
+        "maps": 4092,
+        "nodes": 9537,
+        "cutoff": 677,
+        "D": [],
+        "ratio_bound": 0.9959981800594664,
+        "residual_bound": -0.0008561199476512792,
+        "C_h_upper": 0.008148617196692342,
+        "tail_bound": 5e-324,
+        "power_values": 159138,
+        "witness": "step01_upper.npz",
+        "seconds": 0.989,
+        "sha256": "d9d9852254841062fc680fb6ec585c81db91b3b0524ce4cf7f878ddb3debac32"
+      },
+      "bridgeLower": null
+    },
+    {
+      "step": 2,
+      "t1Units": 2552329,
+      "t2Units": 2573455,
+      "Qcut": 257,
+      "k0": 887,
+      "D": [],
+      "tail": {
+        "passed": true,
+        "tUnits": 2573455,
+        "Qcut": 257,
+        "original_prefix_count": 887,
+        "L": 128,
+        "finite_shell_checks": 16319,
+        "minimum_finite_margin_lower": 8.245151734526693e-05,
+        "global_ratio_lower": 4457.99242666706
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2552329,
+        "N": 32,
+        "fold": true,
+        "maps": 887,
+        "nodes": 9537,
+        "cutoff": 257,
+        "D": [],
+        "ratio_bound": 0.9960851282209967,
+        "residual_bound": -0.0008201310340883449,
+        "C_h_upper": 0.00800372290713973,
+        "tail_bound": 5e-324,
+        "power_values": 63612,
+        "witness": "step02_upper.npz",
+        "seconds": 0.28,
+        "sha256": "64ff3791e13c2b969ecc882788d784523c81963ab77397ee1fa7fbdde96ac133"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2573455,
+        "N": 48,
+        "fold": true,
+        "maps": 27979,
+        "nodes": 30625,
+        "cutoff": 24,
+        "D": [],
+        "ratio_bound": 1.0027579129196629,
+        "residual_bound": 0.0006041317475118934,
+        "C_h_upper": 0.0032322752787902077,
+        "tail_bound": 0.0014183826300078735,
+        "power_values": 1201159,
+        "witness": "step02_lower_R24.npz",
+        "seconds": 10.49,
+        "sha256": "feac52c5bb0723f4a61c40b58a473c083118d365d018c4d35fea41e6f3f634af"
+      }
+    },
+    {
+      "step": 3,
+      "t1Units": 2544331,
+      "t2Units": 2552329,
+      "Qcut": 245,
+      "k0": 826,
+      "D": [
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2552329,
+        "Qcut": 245,
+        "original_prefix_count": 827,
+        "L": 128,
+        "finite_shell_checks": 16322,
+        "minimum_finite_margin_lower": 1.785672288554189e-05,
+        "global_ratio_lower": 4825.45237793555
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2544331,
+        "N": 32,
+        "fold": true,
+        "maps": 826,
+        "nodes": 9537,
+        "cutoff": 245,
+        "D": [
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 0.9960668959414143,
+        "residual_bound": -0.0008305002131756832,
+        "C_h_upper": 0.007949302111043194,
+        "tail_bound": 5e-324,
+        "power_values": 60509,
+        "witness": "step03_upper.npz",
+        "seconds": 0.258,
+        "sha256": "25789a3e642384456039b15756557846833bca3bb72b212ad1be9effd46edd03"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2552329,
+        "N": 32,
+        "fold": true,
+        "maps": 8138,
+        "nodes": 9537,
+        "cutoff": 16,
+        "D": [
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 1.0213888941670282,
+        "residual_bound": 0.004777981685510329,
+        "C_h_upper": 0.00800372290713973,
+        "tail_bound": 0.0025963941265636655,
+        "power_values": 245502,
+        "witness": "step03_lower_R16.npz",
+        "seconds": 1.328,
+        "sha256": "b57af97cd2d0990413baca613dfc0a6ff787a4d84e8f359b584d0eba93b3dcc4"
+      }
+    },
+    {
+      "step": 4,
+      "t1Units": 2517261,
+      "t2Units": 2544331,
+      "Qcut": 241,
+      "k0": 803,
+      "D": [
+        [
+          1,
+          -2,
+          0
+        ],
+        [
+          1,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2544331,
+        "Qcut": 241,
+        "original_prefix_count": 807,
+        "L": 128,
+        "finite_shell_checks": 16323,
+        "minimum_finite_margin_lower": 0.00011254996346992847,
+        "global_ratio_lower": 4972.860168384282
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2517261,
+        "N": 32,
+        "fold": true,
+        "maps": 803,
+        "nodes": 9537,
+        "cutoff": 241,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "ratio_bound": 0.9962228284276081,
+        "residual_bound": -0.0008065570474073135,
+        "C_h_upper": 0.007766868691764502,
+        "tail_bound": 5e-324,
+        "power_values": 59692,
+        "witness": "step04_upper.npz",
+        "seconds": 0.28,
+        "sha256": "5f29d3e1b567837999d18738ebed8fffe30ec2ecb506f57d632bf20cc08c80b9"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2544331,
+        "N": 32,
+        "fold": true,
+        "maps": 27975,
+        "nodes": 9537,
+        "cutoff": 24,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "ratio_bound": 1.0005306546214927,
+        "residual_bound": 0.00011919924344036546,
+        "C_h_upper": 0.007949302111043194,
+        "tail_bound": 0.0017729086485902285,
+        "power_values": 533363,
+        "witness": "step04_lower_R24.npz",
+        "seconds": 4.064,
+        "sha256": "804a7567c8cb50df8c4d633cdedbfbb3e80d25a623c61364a44dbf1bda64ccc6"
+      }
+    },
+    {
+      "step": 5,
+      "t1Units": 2508270,
+      "t2Units": 2517261,
+      "Qcut": 229,
+      "k0": 738,
+      "D": [
+        [
+          1,
+          -2,
+          0
+        ],
+        [
+          1,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2517261,
+        "Qcut": 229,
+        "original_prefix_count": 743,
+        "L": 128,
+        "finite_shell_checks": 16326,
+        "minimum_finite_margin_lower": 0.0001504051689403963,
+        "global_ratio_lower": 5508.437962805955
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2508270,
+        "N": 32,
+        "fold": true,
+        "maps": 738,
+        "nodes": 9537,
+        "cutoff": 229,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 0.9962023775817167,
+        "residual_bound": -0.0008176198581838766,
+        "C_h_upper": 0.007706873532597976,
+        "tail_bound": 5e-324,
+        "power_values": 56906,
+        "witness": "step05_upper.npz",
+        "seconds": 0.266,
+        "sha256": "56b52e09e2d9b0c1c448c1aaf518b187155d715ead8c2d3f7db532c4705e06ee"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2517261,
+        "N": 32,
+        "fold": true,
+        "maps": 8134,
+        "nodes": 9537,
+        "cutoff": 16,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 1.0350010597249295,
+        "residual_bound": 0.008079627879839566,
+        "C_h_upper": 0.007766868691764502,
+        "tail_bound": 0.0033261475610909396,
+        "power_values": 245501,
+        "witness": "step05_lower_R16.npz",
+        "seconds": 1.501,
+        "sha256": "b26209f5188c46fe2b45406279d3db01c237e806bc9b349b8881d9047fd4eba6"
+      }
+    },
+    {
+      "step": 6,
+      "t1Units": 2475331,
+      "t2Units": 2508270,
+      "Qcut": 221,
+      "k0": 696,
+      "D": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2508270,
+        "Qcut": 221,
+        "original_prefix_count": 698,
+        "L": 128,
+        "finite_shell_checks": 16328,
+        "minimum_finite_margin_lower": 0.00016563495041293477,
+        "global_ratio_lower": 5699.675585914601
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2475331,
+        "N": 32,
+        "fold": false,
+        "maps": 696,
+        "nodes": 35937,
+        "cutoff": 221,
+        "D": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ]
+        ],
+        "ratio_bound": 0.9964947383278954,
+        "residual_bound": -0.000751076297991704,
+        "C_h_upper": 0.0074896078834924985,
+        "tail_bound": 5e-324,
+        "power_values": 55265,
+        "witness": "step06_upper.npz",
+        "seconds": 0.357,
+        "sha256": "533c6f86b95623bc5d8bde59c1c8edb79b3b3112f541991e722dfa38eab56415"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2508270,
+        "N": 48,
+        "fold": false,
+        "maps": 8137,
+        "nodes": 117649,
+        "cutoff": 16,
+        "D": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ]
+        ],
+        "ratio_bound": 1.0003862729259756,
+        "residual_bound": 8.734216680678085e-05,
+        "C_h_upper": 0.0030658702502297432,
+        "tail_bound": 0.003544892517039104,
+        "power_values": 553379,
+        "witness": "step06_lower_R16.npz",
+        "seconds": 9.059,
+        "sha256": "669b80b2a2185224a07ca10467dc636183fa4765baea2f86eecde496ff6cb0b8"
+      }
+    },
+    {
+      "step": 7,
+      "t1Units": 2434000,
+      "t2Units": 2475331,
+      "Qcut": 205,
+      "k0": 605,
+      "D": [
+        [
+          1,
+          -2,
+          0
+        ],
+        [
+          1,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2475331,
+        "Qcut": 205,
+        "original_prefix_count": 610,
+        "L": 128,
+        "finite_shell_checks": 16332,
+        "minimum_finite_margin_lower": 0.00023600152678141963,
+        "global_ratio_lower": 6463.240124625033
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2434000,
+        "N": 32,
+        "fold": true,
+        "maps": 605,
+        "nodes": 9537,
+        "cutoff": 205,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "ratio_bound": 0.9957657506648654,
+        "residual_bound": -0.0010328367429178473,
+        "C_h_upper": 0.007222563407492652,
+        "tail_bound": 5e-324,
+        "power_values": 50720,
+        "witness": "step07_upper.npz",
+        "seconds": 0.217,
+        "sha256": "f7ad2a4cda1da22d15e624c40e118da1ff3150688140a88bc79f21e43dd1fddb"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2475331,
+        "N": 48,
+        "fold": true,
+        "maps": 27974,
+        "nodes": 30625,
+        "cutoff": 24,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "ratio_bound": 1.0037361256507988,
+        "residual_bound": 0.0009715771567866404,
+        "C_h_upper": 0.002983780198034557,
+        "tail_bound": 0.0030174069643958135,
+        "power_values": 1200571,
+        "witness": "step07_lower_R24.npz",
+        "seconds": 10.333,
+        "sha256": "e90e35dc479b8a0b35b44630c5acd2041922218b9be4b1a3d4f33d332d37b8ab"
+      }
+    },
+    {
+      "step": 8,
+      "t1Units": 2390000,
+      "t2Units": 2434000,
+      "Qcut": 189,
+      "k0": 553,
+      "D": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2434000,
+        "Qcut": 189,
+        "original_prefix_count": 558,
+        "L": 128,
+        "finite_shell_checks": 16336,
+        "minimum_finite_margin_lower": 0.00036860151429820215,
+        "global_ratio_lower": 7579.966073130281
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2390000,
+        "N": 32,
+        "fold": true,
+        "maps": 553,
+        "nodes": 9537,
+        "cutoff": 189,
+        "D": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 0.9912248794341162,
+        "residual_bound": -0.0024166488275248472,
+        "C_h_upper": 0.006945010550237921,
+        "tail_bound": 5e-324,
+        "power_values": 47825,
+        "witness": "step08_upper.npz",
+        "seconds": 0.2,
+        "sha256": "cf10387c143870bf973550e487a507bc5645713eed60c6729d59ac8f70681d0c"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2434000,
+        "N": 32,
+        "fold": true,
+        "maps": 8134,
+        "nodes": 9537,
+        "cutoff": 16,
+        "D": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 1.0068728087728638,
+        "residual_bound": 0.002014450052408911,
+        "C_h_upper": 0.007222563407492652,
+        "tail_bound": 0.00601842895383821,
+        "power_values": 245445,
+        "witness": "step08_lower_R16.npz",
+        "seconds": 1.321,
+        "sha256": "3e5f7e188abe6aaf585c6032daca6b4f231532c7fd8a35d729200c8c3701e9de"
+      }
+    },
+    {
+      "step": 9,
+      "t1Units": 2380000,
+      "t2Units": 2390000,
+      "Qcut": 173,
+      "k0": 469,
+      "D": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2390000,
+        "Qcut": 173,
+        "original_prefix_count": 474,
+        "L": 128,
+        "finite_shell_checks": 16340,
+        "minimum_finite_margin_lower": 0.0005938011986792759,
+        "global_ratio_lower": 9001.035736461832
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2380000,
+        "N": 32,
+        "fold": true,
+        "maps": 469,
+        "nodes": 9537,
+        "cutoff": 173,
+        "D": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 0.9966593918138021,
+        "residual_bound": -0.0009191488278583181,
+        "C_h_upper": 0.006882889738323351,
+        "tail_bound": 5e-324,
+        "power_values": 43791,
+        "witness": "step09_upper.npz",
+        "seconds": 0.188,
+        "sha256": "b45258b4d92293f5282fa6f39317eb93a63e9cdaad47d79f3895a1e0c814a6ca"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2390000,
+        "N": 32,
+        "fold": true,
+        "maps": 8134,
+        "nodes": 9537,
+        "cutoff": 16,
+        "D": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 1.0828827125579648,
+        "residual_bound": 0.04451956998674344,
+        "C_h_upper": 0.006945010550237921,
+        "tail_bound": 0.008259317993164927,
+        "power_values": 245445,
+        "witness": "step09_lower_R16.npz",
+        "seconds": 1.504,
+        "sha256": "dbd4f27aff0a0bec564d903f5f0edd722163491eeedd6c3ece61eeb05fef1e31"
+      }
+    },
+    {
+      "step": 10,
+      "t1Units": 2375446,
+      "t2Units": 2380000,
+      "Qcut": 165,
+      "k0": 428,
+      "D": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2380000,
+        "Qcut": 165,
+        "original_prefix_count": 433,
+        "L": 128,
+        "finite_shell_checks": 16342,
+        "minimum_finite_margin_lower": 0.0006619878094239289,
+        "global_ratio_lower": 9362.618936896843
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2375446,
+        "N": 32,
+        "fold": true,
+        "maps": 428,
+        "nodes": 9537,
+        "cutoff": 165,
+        "D": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 0.9969286143718145,
+        "residual_bound": -0.0008427085979673675,
+        "C_h_upper": 0.0068547169642711675,
+        "tail_bound": 5e-324,
+        "power_values": 41648,
+        "witness": "step10_upper.npz",
+        "seconds": 0.174,
+        "sha256": "1c6a773497980445af422a7bf148c01e31a81c1cfbe3b62d2ab55532fb75fbbe"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2380000,
+        "N": 32,
+        "fold": true,
+        "maps": 8134,
+        "nodes": 9537,
+        "cutoff": 16,
+        "D": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 1.1015386742719349,
+        "residual_bound": 0.055137271547951276,
+        "C_h_upper": 0.006882889738323351,
+        "tail_bound": 0.008878306280295099,
+        "power_values": 245445,
+        "witness": "step10_lower_R16.npz",
+        "seconds": 1.507,
+        "sha256": "e2c73c3d819b168155d6ace23199f97813167cea28db721ebd7d8581848c9f11"
+      }
+    },
+    {
+      "step": 11,
+      "t1Units": 2344355,
+      "t2Units": 2375446,
+      "Qcut": 161,
+      "k0": 417,
+      "D": [
+        [
+          1,
+          -2,
+          0
+        ],
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2375446,
+        "Qcut": 161,
+        "original_prefix_count": 425,
+        "L": 128,
+        "finite_shell_checks": 16343,
+        "minimum_finite_margin_lower": 0.0006956126062667949,
+        "global_ratio_lower": 9532.469697228613
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2344355,
+        "N": 32,
+        "fold": true,
+        "maps": 417,
+        "nodes": 9537,
+        "cutoff": 161,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "ratio_bound": 0.9970933768740009,
+        "residual_bound": -0.0008114693186161425,
+        "C_h_upper": 0.006664324093491827,
+        "tail_bound": 5e-324,
+        "power_values": 41098,
+        "witness": "step11_upper.npz",
+        "seconds": 0.195,
+        "sha256": "22be64f5dd286bd321e42a2a3919743e90f934cf196013ff405d5e2247f171c3"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2375446,
+        "N": 32,
+        "fold": true,
+        "maps": 8131,
+        "nodes": 9537,
+        "cutoff": 16,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "ratio_bound": 1.0927069916131786,
+        "residual_bound": 0.02891681385650346,
+        "C_h_upper": 0.0068547169642711675,
+        "tail_bound": 0.009175755723695356,
+        "power_values": 245439,
+        "witness": "step11_lower_R16.npz",
+        "seconds": 1.484,
+        "sha256": "0257d236c71e64c3b8c86e88c80663670ba95d7edbb1d256d6a3246a6525e0c5"
+      }
+    },
+    {
+      "step": 12,
+      "t1Units": 2284032,
+      "t2Units": 2344355,
+      "Qcut": 149,
+      "k0": 360,
+      "D": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2344355,
+        "Qcut": 149,
+        "original_prefix_count": 365,
+        "L": 128,
+        "finite_shell_checks": 16346,
+        "minimum_finite_margin_lower": 0.0009763187159166309,
+        "global_ratio_lower": 10785.333675530834
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2284032,
+        "N": 32,
+        "fold": true,
+        "maps": 360,
+        "nodes": 9537,
+        "cutoff": 149,
+        "D": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "ratio_bound": 0.9982347745026459,
+        "residual_bound": -0.000553340109700151,
+        "C_h_upper": 0.006304518896796631,
+        "tail_bound": 5e-324,
+        "power_values": 37553,
+        "witness": "step12_upper.npz",
+        "seconds": 0.155,
+        "sha256": "cbf318a459890e91604c4de5f598e8feec58e7b114a287e8766ee91c5156b30d"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2344355,
+        "N": 32,
+        "fold": true,
+        "maps": 8134,
+        "nodes": 9537,
+        "cutoff": 16,
+        "D": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "ratio_bound": 1.0408036112479142,
+        "residual_bound": 0.014246031545378622,
+        "C_h_upper": 0.006664324093491827,
+        "tail_bound": 0.011499320722642708,
+        "power_values": 244716,
+        "witness": "step12_lower_R16.npz",
+        "seconds": 1.422,
+        "sha256": "fcf9bb0a43625f0faccb2e7faea38feea48639fb183fdff2c889dbf18399e2bc"
+      }
+    },
+    {
+      "step": 13,
+      "t1Units": 2219045,
+      "t2Units": 2284032,
+      "Qcut": 129,
+      "k0": 291,
+      "D": [
+        [
+          1,
+          -2,
+          0
+        ],
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2284032,
+        "Qcut": 129,
+        "original_prefix_count": 301,
+        "L": 128,
+        "finite_shell_checks": 16351,
+        "minimum_finite_margin_lower": 0.0018921660837555028,
+        "global_ratio_lower": 13759.641623468473
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2219045,
+        "N": 32,
+        "fold": true,
+        "maps": 291,
+        "nodes": 9537,
+        "cutoff": 129,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 0.9983108839598223,
+        "residual_bound": -0.0005615084547385129,
+        "C_h_upper": 0.005930838609608137,
+        "tail_bound": 5e-324,
+        "power_values": 32730,
+        "witness": "step13_upper.npz",
+        "seconds": 0.128,
+        "sha256": "93e7897a5c953c8f93e85e0dcd13b9372da7cbe29c173b64f683872c19f1fb96"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2284032,
+        "N": 32,
+        "fold": true,
+        "maps": 8129,
+        "nodes": 9537,
+        "cutoff": 16,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 1.105555835950939,
+        "residual_bound": 0.040477986703902395,
+        "C_h_upper": 0.006304518896796631,
+        "tail_bound": 0.017889567738515282,
+        "power_values": 244700,
+        "witness": "step13_lower_R16.npz",
+        "seconds": 1.292,
+        "sha256": "c816c0ccff75f0ad3ead5f00f380c8d7c48edad90c3ade202783fc1d9823af3f"
+      }
+    },
+    {
+      "step": 14,
+      "t1Units": 2074668,
+      "t2Units": 2219045,
+      "Qcut": 109,
+      "k0": 202,
+      "D": [
+        [
+          1,
+          -2,
+          0
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2219045,
+        "Qcut": 109,
+        "original_prefix_count": 216,
+        "L": 128,
+        "finite_shell_checks": 16356,
+        "minimum_finite_margin_lower": 0.003885475910018175,
+        "global_ratio_lower": 18007.759746171487
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 2074668,
+        "N": 32,
+        "fold": true,
+        "maps": 202,
+        "nodes": 9537,
+        "cutoff": 109,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 0.9988280912061439,
+        "residual_bound": -0.0004916671951949446,
+        "C_h_upper": 0.005150984442208001,
+        "tail_bound": 5e-324,
+        "power_values": 25936,
+        "witness": "step14_upper.npz",
+        "seconds": 0.106,
+        "sha256": "b25a0bdadb5fa8e202720aa359bce9bc78e34f6f90a65d3b31b6e96d82a38172"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2219045,
+        "N": 32,
+        "fold": true,
+        "maps": 8125,
+        "nodes": 9537,
+        "cutoff": 16,
+        "D": [
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "ratio_bound": 1.0737857537954523,
+        "residual_bound": 0.03602822723640863,
+        "C_h_upper": 0.005930838609608137,
+        "tail_bound": 0.028991990144675017,
+        "power_values": 243000,
+        "witness": "step14_lower_R16.npz",
+        "seconds": 1.439,
+        "sha256": "4a1f42457e722e784db9e8834a816e2df3660f698186035d873df39944a7522d"
+      }
+    },
+    {
+      "step": 15,
+      "t1Units": 1857000,
+      "t2Units": 2074668,
+      "Qcut": 77,
+      "k0": 73,
+      "D": [
+        [
+          1,
+          -3,
+          0
+        ],
+        [
+          1,
+          -2,
+          -2
+        ],
+        [
+          1,
+          -2,
+          -1
+        ],
+        [
+          1,
+          -2,
+          0
+        ],
+        [
+          1,
+          -2,
+          1
+        ],
+        [
+          1,
+          -2,
+          2
+        ],
+        [
+          1,
+          -1,
+          -2
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          -1,
+          2
+        ],
+        [
+          1,
+          0,
+          -3
+        ],
+        [
+          1,
+          0,
+          -2
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          -2
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          -2
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          -2,
+          -1
+        ],
+        [
+          2,
+          -2,
+          0
+        ],
+        [
+          2,
+          -2,
+          1
+        ],
+        [
+          2,
+          -1,
+          -2
+        ],
+        [
+          2,
+          -1,
+          -1
+        ],
+        [
+          2,
+          -1,
+          0
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          2,
+          -1,
+          2
+        ],
+        [
+          2,
+          0,
+          -2
+        ],
+        [
+          2,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          -2
+        ],
+        [
+          2,
+          1,
+          -1
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          -1
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      "tail": {
+        "passed": true,
+        "tUnits": 2074668,
+        "Qcut": 77,
+        "original_prefix_count": 123,
+        "L": 128,
+        "finite_shell_checks": 16364,
+        "minimum_finite_margin_lower": 0.019839712292604623,
+        "global_ratio_lower": 33801.34656438531
+      },
+      "prefixUpper": {
+        "passed": true,
+        "mode": "prefix",
+        "kind": "upper",
+        "tUnits": 1857000,
+        "N": 32,
+        "fold": true,
+        "maps": 73,
+        "nodes": 9537,
+        "cutoff": 77,
+        "D": [
+          [
+            1,
+            -3,
+            0
+          ],
+          [
+            1,
+            -2,
+            -2
+          ],
+          [
+            1,
+            -2,
+            -1
+          ],
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -2,
+            1
+          ],
+          [
+            1,
+            -2,
+            2
+          ],
+          [
+            1,
+            -1,
+            -2
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            -1,
+            2
+          ],
+          [
+            1,
+            0,
+            -3
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            1,
+            -2
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            -2
+          ],
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            3,
+            0
+          ],
+          [
+            2,
+            -2,
+            -1
+          ],
+          [
+            2,
+            -2,
+            0
+          ],
+          [
+            2,
+            -2,
+            1
+          ],
+          [
+            2,
+            -1,
+            -2
+          ],
+          [
+            2,
+            -1,
+            -1
+          ],
+          [
+            2,
+            -1,
+            0
+          ],
+          [
+            2,
+            -1,
+            1
+          ],
+          [
+            2,
+            -1,
+            2
+          ],
+          [
+            2,
+            0,
+            -2
+          ],
+          [
+            2,
+            0,
+            -1
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            -2
+          ],
+          [
+            2,
+            1,
+            -1
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            -1
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            1
+          ]
+        ],
+        "ratio_bound": 0.5486246345029773,
+        "residual_bound": -0.23899398879585973,
+        "C_h_upper": 0.0041007055719745715,
+        "tail_bound": 5e-324,
+        "power_values": 14832,
+        "witness": "step15_upper.npz",
+        "seconds": 0.068,
+        "sha256": "525d56a589f429f86f939719bbd553d471b41382c3f0b265a09b0750880ec6f7"
+      },
+      "bridgeLower": {
+        "passed": true,
+        "mode": "cofinite",
+        "kind": "lower",
+        "tUnits": 2074668,
+        "N": 32,
+        "fold": true,
+        "maps": 8089,
+        "nodes": 9537,
+        "cutoff": 16,
+        "D": [
+          [
+            1,
+            -3,
+            0
+          ],
+          [
+            1,
+            -2,
+            -2
+          ],
+          [
+            1,
+            -2,
+            -1
+          ],
+          [
+            1,
+            -2,
+            0
+          ],
+          [
+            1,
+            -2,
+            1
+          ],
+          [
+            1,
+            -2,
+            2
+          ],
+          [
+            1,
+            -1,
+            -2
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            1
+          ],
+          [
+            1,
+            -1,
+            2
+          ],
+          [
+            1,
+            0,
+            -3
+          ],
+          [
+            1,
+            0,
+            -2
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            1,
+            -2
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            -2
+          ],
+          [
+            1,
+            2,
+            -1
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            3,
+            0
+          ],
+          [
+            2,
+            -2,
+            -1
+          ],
+          [
+            2,
+            -2,
+            0
+          ],
+          [
+            2,
+            -2,
+            1
+          ],
+          [
+            2,
+            -1,
+            -2
+          ],
+          [
+            2,
+            -1,
+            -1
+          ],
+          [
+            2,
+            -1,
+            0
+          ],
+          [
+            2,
+            -1,
+            1
+          ],
+          [
+            2,
+            -1,
+            2
+          ],
+          [
+            2,
+            0,
+            -2
+          ],
+          [
+            2,
+            0,
+            -1
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            -2
+          ],
+          [
+            2,
+            1,
+            -1
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            -1
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            1
+          ]
+        ],
+        "ratio_bound": 1.1540745547629958,
+        "residual_bound": 0.10087533407201531,
+        "C_h_upper": 0.005150984442208001,
+        "tail_bound": 0.08750684697434377,
+        "power_values": 239400,
+        "witness": "step15_lower_R16.npz",
+        "seconds": 1.505,
+        "sha256": "c72d6ac99f4e2e0fb864a2354b049fef7a1b93d1d697231424306a69208ca86d"
+      }
+    }
+  ],
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "numba": "0.68.1",
+    "python_flint": "0.9.0"
+  },
+  "assumptions": "The spectrum lemma and K=4 and the Section 7 interpolation/eigenfunction-tail bounds in the manuscript. Basic binary64 operations obey IEEE-754 rounding to nearest; nextafter gives adjacent binary64 numbers; Numba fastmath is disabled."
+}
