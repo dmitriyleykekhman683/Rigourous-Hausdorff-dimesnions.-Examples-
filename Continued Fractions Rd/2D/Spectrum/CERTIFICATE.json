@@ -1,0 +1,241 @@
+{
+  "claim": "DS(holomorphic complex continued fractions)=[0,h(E)]",
+  "steps": [
+    {
+      "step": 1,
+      "t1Units": 1837954,
+      "t2Units": 2000000,
+      "Qcut": 709,
+      "D": [],
+      "k0": 254,
+      "prefixUpper": {
+        "witness": "step01_upper.npz"
+      },
+      "bridgeLower": null
+    },
+    {
+      "step": 2,
+      "t1Units": 1823789,
+      "t2Units": 1837954,
+      "Qcut": 389,
+      "D": [],
+      "k0": 135,
+      "prefixUpper": {
+        "witness": "step02_upper.npz"
+      },
+      "bridgeLower": {
+        "witness": "step02_lower_R32_N64.npz"
+      }
+    },
+    {
+      "step": 3,
+      "t1Units": 1796238,
+      "t2Units": 1823789,
+      "Qcut": 377,
+      "D": [
+        [
+          1,
+          -2
+        ]
+      ],
+      "k0": 132,
+      "prefixUpper": {
+        "witness": "step03_upper.npz"
+      },
+      "bridgeLower": {
+        "witness": "step03_lower_R32_N64.npz"
+      }
+    },
+    {
+      "step": 4,
+      "t1Units": 1757280,
+      "t2Units": 1796238,
+      "Qcut": 337,
+      "D": [
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "k0": 113,
+      "prefixUpper": {
+        "witness": "step04_upper.npz"
+      },
+      "bridgeLower": {
+        "witness": "step04_lower_R32_N64.npz"
+      }
+    },
+    {
+      "step": 5,
+      "t1Units": 1703661,
+      "t2Units": 1757280,
+      "Qcut": 289,
+      "D": [
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "k0": 93,
+      "prefixUpper": {
+        "witness": "step05_upper.npz"
+      },
+      "bridgeLower": {
+        "witness": "step05_lower_R32_N64.npz"
+      }
+    },
+    {
+      "step": 6,
+      "t1Units": 1621053,
+      "t2Units": 1703661,
+      "Qcut": 233,
+      "D": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "k0": 76,
+      "prefixUpper": {
+        "witness": "step06_upper.npz"
+      },
+      "bridgeLower": {
+        "witness": "step06_lower_R32_N64.npz"
+      }
+    },
+    {
+      "step": 7,
+      "t1Units": 1458101,
+      "t2Units": 1621053,
+      "Qcut": 169,
+      "D": [
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "k0": 46,
+      "prefixUpper": {
+        "witness": "step07_upper.npz"
+      },
+      "bridgeLower": {
+        "witness": "step07_lower_R32_N64.npz"
+      }
+    },
+    {
+      "step": 8,
+      "t1Units": 1232000,
+      "t2Units": 1458101,
+      "Qcut": 85,
+      "D": [
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "k0": 16,
+      "prefixUpper": {
+        "witness": "step08_upper.npz"
+      },
+      "bridgeLower": {
+        "witness": "step08_lower_R32_N64.npz"
+      }
+    }
+  ]
+}

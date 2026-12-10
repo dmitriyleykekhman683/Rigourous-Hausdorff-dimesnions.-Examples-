@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "independent_Arb_action_checks": 72,
+  "exact_fraction_geometry_checks": 300,
+  "holomorphic_minus_sign_checked": true,
+  "both_Bt_branches_exercised": true,
+  "full_grid_and_nonsymmetric_alphabet": true
+}
