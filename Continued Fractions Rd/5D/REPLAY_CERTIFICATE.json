@@ -1,0 +1,61 @@
+{
+  "dimension": 5,
+  "dimension_interval": [
+    "3.7",
+    "3.9"
+  ],
+  "interval_certified": true,
+  "certificates": {
+    "lower": {
+      "passed": true,
+      "dimension": 5,
+      "N": 24,
+      "R": 8,
+      "tUnits": 3700000,
+      "kind": "lower",
+      "ratio_bound": 1.005496845733462,
+      "residual_bound": 0.0009159466418458272,
+      "C_h_upper": 0.07152882927740578,
+      "C_R_lower": 0,
+      "C_R_upper": 4.091642252881863,
+      "tail_coefficient_used": 0,
+      "gamma_upper": 2.1370567583485195e-09,
+      "representative_nodes": 45500,
+      "full_folded_nodes": 714025,
+      "maps": 75183,
+      "seconds": 54.938,
+      "witness": "endpoint_lower_N24_R8_t3700000.npz",
+      "sha256": "8f17ade2d3cbd628390e7960fc16a17294292b33ce949f8acc65ebd4cf55b739"
+    },
+    "upper": {
+      "passed": true,
+      "dimension": 5,
+      "N": 20,
+      "R": 14,
+      "tUnits": 3900000,
+      "kind": "upper",
+      "ratio_bound": 0.9944290975830345,
+      "residual_bound": -0.0014811281798237372,
+      "C_h_upper": 0.14725416588923268,
+      "C_R_lower": 0.00020801705151941952,
+      "C_R_upper": 0.04073155094043032,
+      "tail_coefficient_used": 0.04073155094043032,
+      "gamma_upper": 3.734422333161e-08,
+      "representative_nodes": 21021,
+      "full_folded_nodes": 307461,
+      "maps": 1313925,
+      "seconds": 378.032,
+      "witness": "endpoint_upper_N20_R14_t3900000.npz",
+      "sha256": "d853def35b5dad47bb517bc88c6610af4031120fb0790967ab55f7bca07184c8"
+    }
+  },
+  "environment": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "numba": "0.68.1",
+    "python_flint": "0.9.0"
+  },
+  "assumptions": "The manuscript Section 7 derivative, interpolation and lattice-tail estimates. IEEE-754 binary64 round-to-nearest basic operations; Numba fastmath disabled. Arb at 128 bits encloses scalar powers and constants. All signed digits with |e|<R are retained explicitly; reflection and transverse permutation symmetries reduce only the checked grid rows."
+}

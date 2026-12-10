@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "dimension": 5,
+  "dimension_interval": [
+    "3.7",
+    "3.9"
+  ],
+  "lower": {
+    "t": "3.7",
+    "h": "1/24",
+    "R": 8,
+    "C_h": "0.07152883",
+    "tail_coefficient": "0",
+    "ratio_bound": 1.005496845055397
+  },
+  "upper": {
+    "t": "3.9",
+    "h": "1/20",
+    "R": 14,
+    "C_h": "0.14725417",
+    "tail_coefficient": "0.04073156",
+    "ratio_bound": 0.9944291574920298
+  }
+}

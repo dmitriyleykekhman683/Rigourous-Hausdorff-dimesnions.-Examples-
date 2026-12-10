@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "large_cutoff_alphabet_counts": {
+    "8": 75183,
+    "14": 1313925
+  },
+  "exact_fraction_geometry_checks": 500,
+  "independent_Arb_raw_action_checks": 18,
+  "independent_Arb_corrected_action_checks": 18,
+  "reflection_and_permutation_witness_invariance": true,
+  "full_retained_alphabet": 386
+}
