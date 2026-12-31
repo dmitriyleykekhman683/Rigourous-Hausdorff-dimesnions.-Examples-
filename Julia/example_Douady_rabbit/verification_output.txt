@@ -1,0 +1,20 @@
+Checked 4000 disks with exact fractions...
+Checked 8000 disks with exact fractions...
+Checked 12000 disks with exact fractions...
+Checked 16000 disks with exact fractions...
+VERIFIED using exact integers and rational intervals.
+The parameter disk contains exactly one root of P(c)=c^3+2c^2+c+1.
+This root has positive imaginary part and gives the superattracting period-3 rabbit.
+All 17084 nearest-lattice center decisions are strict and the exact search closes.
+All 34168 inverse-branch inclusions are verified for the exact parameter.
+Radius range: [1/256, 3663/131072]; r0=529/131072.
+beta belongs to the interior of D0 and |2 beta|>5/2.
+min |z_i-c| > 0.11754; min dist(c,D_i) > 0.11088.
+Every inverse-image inclusion has margin > 0.000092.
+|u_i| < 0.093 and (e_i+Delta_i)/r_destination < 0.99656.
+The h=1/2, initial-radius-1/2 construction fails because |i-c|<3/10.
+Generation counts: [1, 1, 2, 4, 8, 16, 32, 64, 124, 238, 378, 520, 660, 782, 848, 968, 1050, 1044, 1036, 1010, 930, 858, 810, 708, 706, 616, 552, 440, 384, 318, 306, 242, 228, 180, 168, 148, 130, 114, 100, 76, 68, 50, 40, 36, 30, 26, 14, 10, 6, 4]
+s 1.3934548563 centers 17084 residual [5.7050566738946767e-12, 2.0117744065509987e-10] H [0.92555671738374612, 32.209973802918491] max Q 0.99655994782188628 max tail 2.6085169492822379e-24 max u 0.092925464829567664 K 10 L 24 s_interval [1.3934548562999998, 1.3934548563000002]
+s 1.39345485634 centers 17084 residual [-1.9051953432825386e-10, -5.3952614850291411e-12] H [0.92555671738138823, 32.209973806665488] max Q 0.99655994782188628 max tail 2.6085169497803062e-24 max u 0.092925464829567664 K 10 L 24 s_interval [1.3934548563399998, 1.3934548563400002]
+Negative checks passed: zero radius, invalid destination, non-Hermitian coefficients, nonpositive family, truncated file, trailing data, and an inconclusive constant family.
+CERTIFIED: 1.39345485630 < dim_H J(z^2+c_rabbit) < 1.39345485634

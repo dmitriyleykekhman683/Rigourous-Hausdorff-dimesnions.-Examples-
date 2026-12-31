@@ -1,0 +1,12 @@
+VERIFIED using exact integers and rational intervals.
+The parameter disk contains exactly one root of P(c)=c^3+2c^2+c+1.
+This root has positive imaginary part and gives the superattracting period-3 rabbit.
+All 17084 nearest-lattice center decisions are strict and the exact search closes.
+All 34168 inverse-branch inclusions are verified for the exact parameter.
+Radius range: [1/256, 3663/131072]; r0=529/131072.
+beta belongs to the interior of D0 and |2 beta|>5/2.
+min |z_i-c| > 0.11754; min dist(c,D_i) > 0.11088.
+Every inverse-image inclusion has margin > 0.000092.
+|u_i| < 0.093 and (e_i+Delta_i)/r_destination < 0.99656.
+The h=1/2, initial-radius-1/2 construction fails because |i-c|<3/10.
+Generation counts: [1, 1, 2, 4, 8, 16, 32, 64, 124, 238, 378, 520, 660, 782, 848, 968, 1050, 1044, 1036, 1010, 930, 858, 810, 708, 706, 616, 552, 440, 384, 318, 306, 242, 228, 180, 168, 148, 130, 114, 100, 76, 68, 50, 40, 36, 30, 26, 14, 10, 6, 4]
