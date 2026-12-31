@@ -1,0 +1,87 @@
+Arithmetic and analytic bounds
+==============================
+
+The theorem assumes the usual correctness of IEEE binary64 elementary
+arithmetic, sqrt, nextafter, and MPFR's documented directed rounding.
+This is a reproducible computer-assisted certificate, not a formal
+proof-assistant development. Ordinary complex square root and division
+are used only to propose centers; their errors are enclosed by residual
+checks, so their approximation accuracy is not trusted.
+
+Candidate generation
+--------------------
+The candidates use K=12 and normalized updates sum A*C_j*A^*, starting
+from h[i,0,0]=1 and all other coefficients zero. The normalization factor
+is common to all disks. At the end, each matrix is made exactly Hermitian;
+the verifier treats the resulting binary64 numbers as exact rationals.
+
+Geometry
+--------
+verify_basilica_disks.py constructs 1510 lattice centers with spacing
+1/64 and dyadic radii on a 1/65536 grid. It verifies every nearest-lattice
+decision, beta in D0, critical-value avoidance, and all inverse-image
+inclusions by exact fractions and integer square roots. The driver
+compares the binary certificate geometry with the reconstructed CSV.
+The C++ verifier independently checks beta, avoidance of -1, and all
+local branch inclusions, so its residual conclusion does not rely on
+successful convergence of the radius-construction algorithm.
+
+Ball arithmetic
+---------------
+A ball B(m,r) denotes {z: |z-m|<=r}. ball.hpp supplies conservative
+binary64 forward-error cushions, with nextafter rounding for scalar
+radius operations. All values encountered have small finite magnitude;
+nonfinite values are rejected. The arithmetic cushions exceed the
+standard IEEE error bounds for the component operations.
+
+Addition uses the sum of input radii plus a cushion on the rounded
+complex center. Multiplication uses |m_a| r_b + |m_b| r_a + r_a r_b,
+plus a center-rounding cushion. The modulus bounds include relative
+and absolute cushions to cover the squares, sum, square root and
+underflow. A candidate quotient q is certified from
+
+  |a/b-q| <= sup|a-q b| / inf|b|.
+
+Square-root candidate q is certified by Rouche's theorem: for residual
+E>=sup|q^2-a|, the chosen radius R is explicitly checked to satisfy
+
+  0<R<inf|q|,  R(2 inf|q|-R)>E.
+
+This gives one square root in the certified disk, with the other root
+obtained by negation. The branch disk avoids zero. Multiplication and
+addition are compiled with contraction disabled and without fast math.
+
+MPFR powers and decimal exponents
+---------------------------------
+The real prefactor (2|a|)^(-s/2) is enclosed by MPFR at 96-bit precision
+using directed rounding at the four corners of the positive base / real
+exponent interval. The rounded binary64 exponent has a ball radius of
+one adjacent-double spacing. The recurrence exponent -s/4 is itself
+computed by ball arithmetic. The reproduction driver confirms exact
+decimal membership using Fraction, including the distinction between
+the decimal endpoint and its rounded floating-point value.
+
+Analytic tails
+--------------
+edge.hpp computes [t^n](W Q^k) for n=0,...,L, with L=36. For the
+binomial series with exponents 1/2 and -s/4, successive coefficient
+moduli beyond L are bounded by |u| times the previous modulus. The
+remaining geometric series therefore bounds both the Q tail and the
+W tail. Convolutions account for omitted tails and the finite-product
+coefficients above L, giving an l1 tail bound for every W Q^k.
+
+The verifier includes all residual coefficients through L in EACH
+variable. It uses the full interval constant coefficient and bounds
+the remaining polynomial on the unit disk by the sum of coefficient
+moduli. The analytic transfer tail is added separately. Hermitian
+symmetry is checked exactly; the real residual therefore has a real
+constant interval and paired conjugate off-diagonal terms.
+
+Acceptance
+----------
+Every H_i must be positive on its whole disk, with a uniform upper
+bound. The residual must have the same strict sign on ALL disks.
+The stored lower and upper trials pass with opposite signs. The driver
+also checks the outward-rounded bounds printed in the LaTeX fragment.
+The positive-operator argument then proves the two pressure signs;
+hyperbolicity and Bowen's formula give the Hausdorff dimension bracket.
