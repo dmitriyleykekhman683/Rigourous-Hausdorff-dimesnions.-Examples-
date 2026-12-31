@@ -1,0 +1,17 @@
+VERIFIED using only exact rational and integer arithmetic.
+1510 centers; 3020 verified inverse-branch inclusions.
+All nearest-lattice decisions are strict.
+Radius updates: 50 changing passes, then one unchanged pass.
+Radius range: [1/64, 779/16384]; r0=1/64.
+min |z_i+1| = sqrt(181)/64.
+beta belongs to the interior of D0.
+Every disk has distance > 1879/10000 from the critical value -1.
+Every inclusion has certified margin at least 1/65536.
+All local series parameters satisfy |u_i| < 127/1000.
+Generation counts: [1, 1, 2, 4, 8, 16, 32, 62, 98, 136, 160, 194, 184, 168, 108, 86, 76, 66, 32, 20, 12, 12, 8, 8, 8, 4, 4]
+s=1.2683548149999999 K=12 eta=1.0000000002837801 iterations=177 change=1.954e-14
+s 1.2683548149999999 centers 1510 residual [2.8035001679711986e-10, 4.0949578787538348e-09] H [0.98804699960482056, 14.417917211297581] max Q 0.99967215804281206 max tail 1.6307023676712416e-32 max u 0.12677195324484089 K 12 L 36 s_interval [1.2683548149999997, 1.2683548150000001]
+s=1.268354816 K=12 eta=0.99999999986270316 iterations=176 change=1.776e-14
+s 1.268354816 centers 1510 residual [-1.9829621652126172e-09, -1.3561774618361484e-10] H [0.9880469995934793, 14.417917243955632] max Q 0.99967215804281206 max tail 1.6307023748595469e-32 max u 0.12677195324484089 K 12 L 36 s_interval [1.2683548159999998, 1.2683548160000002]
+Negative checks passed: zero radius, invalid destination, non-Hermitian coefficients, nonpositive family, truncated file, trailing data, and an inconclusive constant family.
+CERTIFIED: 1.268354815 < dim_H J(z^2-1) < 1.268354816
